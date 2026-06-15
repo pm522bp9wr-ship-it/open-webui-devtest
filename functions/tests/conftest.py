@@ -108,6 +108,14 @@ def pe():
     return module
 
 
+@pytest.fixture()
+def gm():
+    """The imported grok_multi_agent pipe module."""
+    import grok_multi_agent as module
+
+    return module
+
+
 class EventCollector:
     """Fake __event_emitter__ that records emitted events."""
 
